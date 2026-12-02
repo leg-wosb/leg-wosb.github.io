@@ -1,10 +1,166 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>leg wosb site</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legion Estelar — Гильдия World of Sea Battle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Manrope:wght@400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p>leg wosb site1</p>
+
+<!-- Декоративный фон -->
+<div class="bg-decor" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="grid-overlay"></div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="container">
+        <nav>
+            <a href="#" class="logo">
+                <span class="logo-mark">⚓</span>
+                <span class="logo-text">Legion <em>Estelar</em></span>
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Меню">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">О гильдии</a></li>
+                <li><a href="#join">Вступить</a></li>
+                <li><a href="#contact">Связь</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container hero-inner">
+        <span class="hero-badge">✦ Фракция Испания ✦</span>
+        <h1>Legion <span>Estelar</span></h1>
+        <p class="hero-sub">Элитная гильдия World of Sea Battle</p>
+        <p class="hero-desc">Стратегия. Дисциплина. Честь. Мы правим морями под флагом Испании.</p>
+        <div class="hero-actions">
+            <a href="#join" class="btn btn-primary">Присоединиться</a>
+            <a href="#about" class="btn btn-ghost">Узнать больше</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <strong class="stat-num">24/7</strong>
+                <span>Активные бои</span>
+            </div>
+            <div class="stat">
+                <strong class="stat-num">★★★</strong>
+                <span>Элитный состав</span>
+            </div>
+            <div class="stat">
+                <strong class="stat-num stat-num--accent">ESP</strong>
+                <span>Фракция Испания</span>
+            </div>
+        </div>
+    </div>
+    <div class="wave-divider"></div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section-about">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-eyebrow">01 — О нас</span>
+            <h2 class="section-title">О гильдии</h2>
+            <p class="section-lead">Мы не просто собираем игроков — мы строим флот.</p>
+        </div>
+
+        <div class="about-content">
+            <p>
+                <strong>Legion Estelar</strong> — элитная гильдия для опытных командных игроков
+                <em>World of Sea Battle</em>. Мы представляем фракцию <strong>Испания</strong>
+                и объединяем стратегически мыслящих капитанов, готовых к масштабным морским
+                сражениям и координационной игре.
+            </p>
+            <p>
+                Наша гильдия ценит дисциплину, стратегическое мышление и командную работу.
+                Мы участвуем в регулярных битвах, турнирах и развиваемся как сообщество,
+                отстаивая честь испанской фракции.
+            </p>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <span class="feature-num">01</span>
+                <div class="feature-icon">⚔️</div>
+                <h3>Активные бои</h3>
+                <p>Ежедневные морские сражения и командные операции на всех фронтах.</p>
+                <div class="feature-line"></div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-num">02</span>
+                <div class="feature-icon">🎯</div>
+                <h3>Стратегия</h3>
+                <p>Продуманная тактика, разбор боёв и координация действий в реальном времени.</p>
+                <div class="feature-line"></div>
+            </div>
+            <div class="feature-card">
+                <span class="feature-num">03</span>
+                <div class="feature-icon">🤝</div>
+                <h3>Команда</h3>
+                <p>Дружное сообщество опытных игроков, готовых прикрыть тебя в бою.</p>
+                <div class="feature-line"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Join Section -->
+<section id="join" class="join-section">
+    <div class="container">
+        <div class="join-card">
+            <span class="section-eyebrow">02 — Набор</span>
+            <h2 class="section-title">Вступить в гильдию</h2>
+            <p>
+                Готов стать частью элиты? Присоединяйся к нашему Discord-серверу
+                и подавай заявку на вступление.
+            </p>
+            <a href="#" class="btn btn-primary btn-lg" target="_blank">Присоединиться к Discord</a>
+            <p class="join-note">Отбор строгий. Слабакам тут не место.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-eyebrow">03 — Командование</span>
+            <h2 class="section-title">Связь с адмиралами</h2>
+            <p class="section-lead">Верховное командование гильдии всегда на связи.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div class="contact-icon">👑</div>
+                <h3>Верховный Адмирал</h3>
+                <p>Командование гильдией<br>Связь через Discord</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon">⚓</div>
+                <h3>Адмиралы</h3>
+                <p>Старшее командование<br>Прямая связь в игре</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container footer-inner">
+        <div class="footer-brand">⚓ Legion Estelar</div>
+        <p>&copy; 2025 Legion Estelar. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
